@@ -1,0 +1,18 @@
+{
+  "people": [
+    {
+      "name": "边风炜",
+      "subtitle": "今日头条认证主页",
+      "status": "已核验",
+      "url": "https://www.toutiao.com/c/user/token/MS4wLjABAAAAotoUXuRERs6C0p6YM-LpdSTrsDKWubG_h8rJZvuNTwM/",
+      "color": "#007AFF"
+    },
+    {
+      "name": "付鹏",
+      "subtitle": "今日头条用户搜索入口",
+      "status": "官方主页待核验",
+      "url": "https://www.toutiao.com/search/?keyword=%E4%BB%98%E9%B9%8F",
+      "color": "#AF52DE"
+    }
+  ]
+}
